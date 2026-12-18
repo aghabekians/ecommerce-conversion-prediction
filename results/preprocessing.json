@@ -1,0 +1,41 @@
+{
+  "flag_modes": {
+    "visited_pricing": 0,
+    "added_to_cart": 0,
+    "watched_video": 0,
+    "read_reviews": 0,
+    "opened_email": 0,
+    "returning_visitor": 0,
+    "used_search": 0,
+    "clicked_ad": 0,
+    "mobile_device": 1
+  },
+  "numeric_upper_bounds": {
+    "session_duration_min": 25.109999999999996,
+    "pages_viewed": 19.0
+  },
+  "numeric_imputation_medians": {
+    "session_duration_min": 6.13,
+    "pages_viewed": 5.0,
+    "age": 34.0
+  },
+  "binarization_thresholds": {
+    "session_duration_min": 6.13,
+    "pages_viewed": 5.0,
+    "age": 34.0
+  },
+  "feature_order": [
+    "visited_pricing",
+    "added_to_cart",
+    "watched_video",
+    "read_reviews",
+    "opened_email",
+    "returning_visitor",
+    "used_search",
+    "clicked_ad",
+    "mobile_device",
+    "long_session",
+    "many_pages",
+    "age_above_median"
+  ]
+}

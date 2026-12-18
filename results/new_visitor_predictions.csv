@@ -1,0 +1,5 @@
+visited_pricing,added_to_cart,watched_video,read_reviews,opened_email,returning_visitor,used_search,clicked_ad,mobile_device,session_duration_min,pages_viewed,age,p_no_conversion,p_conversion,prediction_at_0_5,prediction_tuned
+1,1,1,1,0,1,1,0,0,10,8,28,0.03975819,0.96024181,1,1
+0,0,0,0,0,0,1,1,1,2,2,45,0.97290854,0.02709146,0,0
+1,0,0,1,1,0,0,0,1,12,4,25,0.67763231,0.32236769,0,0
+0,1,0,0,0,1,0,0,0,3,9,50,0.54053377,0.45946623,0,1
